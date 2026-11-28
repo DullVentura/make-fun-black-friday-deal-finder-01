@@ -1,0 +1,75 @@
+/* Black Friday Finder — one stylesheet, no framework. Dense, readable cards. */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #f4f5f7; color: #111827; }
+a { color: #1d4ed8; }
+.topbar { background: #0f172a; color: #fff; display: flex; align-items: center; gap: 18px; padding: 12px 20px; flex-wrap: wrap; }
+.brand { font-weight: 900; letter-spacing: .5px; font-size: 19px; white-space: nowrap; }
+.brand .mark { color: #f59e0b; }
+.topnav { display: flex; gap: 4px; flex-wrap: wrap; }
+.topnav a { color: #e2e8f0; text-decoration: none; padding: 6px 10px; border-radius: 6px; font-size: 14px; font-weight: 600; }
+.topnav a:hover { background: #1e293b; color: #fff; }
+.checked-badge { margin-left: auto; background: #f59e0b; color: #111827; font-weight: 800; font-size: 12px; padding: 6px 10px; border-radius: 999px; white-space: nowrap; }
+.hero { background: #fff; border-bottom: 1px solid #e5e7eb; padding: 12px 20px 10px; }
+.hero h1 { margin: 0 0 4px; font-size: 25px; line-height: 1.15; letter-spacing: -.5px; }
+.hero-sub { margin: 0 0 10px; font-size: 14px; line-height: 1.45; color: #374151; max-width: 900px; }
+.stats { display: flex; gap: 10px; flex-wrap: wrap; }
+.stat { background: #0f172a; color: #fff; border-radius: 10px; padding: 8px 14px; }
+.stat b { display: block; font-size: 20px; line-height: 1.1; color: #fbbf24; }
+.stat span { font-size: 12px; color: #cbd5e1; }
+.controls { background: #fff; border-bottom: 1px solid #e5e7eb; padding: 10px 20px 8px; position: sticky; top: 0; z-index: 5; }
+#search { width: 100%; max-width: 560px; font-size: 16px; padding: 10px 12px; border: 2px solid #0f172a; border-radius: 8px; }
+.chips { display: flex; gap: 6px; flex-wrap: wrap; margin: 10px 0 8px; }
+.chip { border: 1px solid #cbd5e1; background: #fff; border-radius: 999px; padding: 6px 12px; font-size: 13px; font-weight: 700; cursor: pointer; color: #111827; }
+.chip.active { background: #0f172a; color: #fff; border-color: #0f172a; }
+.selects { display: flex; gap: 14px; flex-wrap: wrap; font-size: 13px; font-weight: 600; color: #374151; }
+.selects select { font-size: 14px; padding: 5px 6px; border-radius: 6px; border: 1px solid #cbd5e1; margin-left: 4px; }
+.count { margin: 8px 0 0; font-size: 13px; color: #4b5563; font-weight: 600; }
+#main { padding: 16px 20px 8px; max-width: 1280px; margin: 0 auto; }
+.grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.card { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 12px 13px 11px; display: flex; flex-direction: column; }
+.card-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+.store { font-size: 12px; font-weight: 800; letter-spacing: .4px; text-transform: uppercase; color: #1d4ed8; }
+.store.big { font-size: 14px; }
+.pct { background: #b91c1c; color: #fff; font-weight: 800; font-size: 13px; padding: 2px 8px; border-radius: 999px; }
+.card-title { margin: 0 0 8px; font-size: 15px; line-height: 1.3; min-height: 40px; }
+.card-price { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.now { font-size: 23px; font-weight: 900; letter-spacing: -.5px; }
+.was { font-size: 14px; color: #6b7280; text-decoration: line-through; }
+.save { font-size: 12px; font-weight: 700; color: #15803d; }
+.card-verdict { margin: 8px 0 6px; }
+.verdict { font-size: 11px; font-weight: 800; letter-spacing: .5px; padding: 3px 8px; border-radius: 5px; }
+.v-new { background: #dcfce7; color: #166534; border: 1px solid #16a34a; }
+.v-strong { background: #dbeafe; color: #1e40af; border: 1px solid #3b82f6; }
+.v-good { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+.v-routine { background: #f3f4f6; color: #4b5563; border: 1px solid #9ca3af; }
+.card-note { margin: 0 0 6px; font-size: 12.5px; line-height: 1.4; color: #374151; }
+.card-checked { margin: 0 0 8px; font-size: 11px; color: #6b7280; }
+.card-link { font-weight: 800; font-size: 14px; text-decoration: none; }
+.card-link:hover { text-decoration: underline; }
+.card-detail { font-size: 12px; color: #4b5563; margin-top: 5px; }
+.empty { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 30px; text-align: center; font-size: 15px; }
+.detail { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 20px 22px; max-width: 760px; }
+.detail h2 { font-size: 26px; margin: 8px 0 12px; line-height: 1.2; }
+.detail h3 { font-size: 16px; margin: 18px 0 8px; }
+.back { font-weight: 700; font-size: 14px; text-decoration: none; }
+.detail-head { display: flex; gap: 10px; align-items: center; margin-top: 10px; }
+.detail-prices { display: flex; gap: 28px; flex-wrap: wrap; margin: 4px 0 12px; }
+.detail-prices .lbl { display: block; font-size: 12px; color: #6b7280; font-weight: 700; text-transform: uppercase; letter-spacing: .5px; }
+.big-price { font-size: 34px; font-weight: 900; }
+.struck { font-size: 22px; color: #6b7280; text-decoration: line-through; font-weight: 700; }
+.big-save { font-size: 22px; font-weight: 900; color: #15803d; }
+.detail-why { font-size: 15px; line-height: 1.6; color: #1f2937; }
+.compare { border-collapse: collapse; width: 100%; font-size: 15px; }
+.compare th, .compare td { border-bottom: 1px solid #e5e7eb; padding: 9px 8px; text-align: left; }
+.compare th { background: #f9fafb; }
+.cta { display: inline-block; background: #0f172a; color: #fff; font-weight: 800; font-size: 16px; padding: 11px 18px; border-radius: 8px; text-decoration: none; margin: 6px 0 10px; }
+.foot { max-width: 1280px; margin: 0 auto; padding: 8px 20px 26px; font-size: 13px; line-height: 1.55; color: #374151; }
+.fine { font-size: 12px; color: #6b7280; }
+@media (max-width: 900px) { .grid { grid-template-columns: repeat(2, 1fr); } .hero h1 { font-size: 24px; } }
+@media (max-width: 520px) {
+  .grid { grid-template-columns: 1fr; }
+  .topbar { padding: 10px 12px; gap: 8px; }
+  .checked-badge { margin-left: 0; }
+  .hero, .controls, #main { padding-left: 12px; padding-right: 12px; }
+  .card-title { min-height: 0; }
+}
