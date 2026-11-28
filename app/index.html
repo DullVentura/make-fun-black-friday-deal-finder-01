@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Friday Finder — 32 real deals, checked 28 Nov 2026</title>
+<meta name="description" content="Black Friday and Cyber Monday deals that are actually real: 32 deals checked 28 Nov 2026, each with store, sale price, usual price, discount and check time.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="mark">&#9670;</span> BLACK FRIDAY FINDER</div>
+  <nav class="topnav">
+    <a href="#/">All deals</a>
+    <a href="#/cat/tvs">TVs</a>
+    <a href="#/cat/audio">Audio</a>
+    <a href="#/cat/laptops">Laptops</a>
+    <a href="#/cat/gaming">Gaming</a>
+    <a href="#/compare">Compare</a>
+  </nav>
+  <div class="checked-badge">CHECKED 28 NOV 2026</div>
+</header>
+
+<section class="hero">
+  <h1>Black Friday deals that are actually real.</h1>
+  <p class="hero-sub">Every price below was read on <strong>28 Nov 2026</strong> at the store, or in a deals
+  source naming the store. No invented prices, no stale sales — each card says when it was
+  checked, where it was read, and whether it is really a deal.</p>
+  <div class="stats" id="stats"></div>
+</section>
+
+<section class="controls" id="controls">
+  <input id="search" type="search" placeholder="Search deals — try &quot;sony&quot;, &quot;tv&quot;, &quot;laptop&quot;&hellip;" aria-label="Search deals">
+  <div class="chips" id="chips"></div>
+  <div class="selects">
+    <label>Store <select id="store"><option value="all">All stores</option></select></label>
+    <label>Min. discount <select id="minoff">
+      <option value="0">Any discount</option>
+      <option value="20">20% off or more</option>
+      <option value="40">40% off or more</option>
+      <option value="50">50% off or more</option>
+    </select></label>
+    <label>Sort <select id="sort">
+      <option value="discount">Biggest discount first</option>
+      <option value="saving">Biggest saving ($) first</option>
+      <option value="price-asc">Price: low to high</option>
+      <option value="price-desc">Price: high to low</option>
+    </select></label>
+  </div>
+  <p class="count" id="count"></p>
+</section>
+
+<main id="main"></main>
+
+<footer class="foot">
+  <p><strong>How we check:</strong> a deal is listed only when a store or a deals source naming that store
+  showed the product, the sale price and the usual price on 28 Nov 2026. Discount = (usual &minus; sale) &divide; usual.
+  Best Buy doorbusters end Sat 28 Nov; Walmart &amp; Target sales end Sun 29 Nov; Amazon Black Friday Week ends Mon 30 Nov (Cyber Monday).</p>
+  <p class="fine">Prices can change or sell out — check the store page before you buy. Store links open the store&rsquo;s own search for the product. Made for shoppers, not for ads.</p>
+</footer>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>
